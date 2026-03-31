@@ -1,0 +1,121 @@
+Interactive Tutorials and Automated Testing for Reltrans
+Contributor Information
+Name: Suryakiran P S
+
+Time-zone: IST (UTC+5:30)
+
+
+GitHub/Forge username: suryakiranps1
+
+Blog: https://dev.to/suryakiran_ps_9736ebcc5c
+
+**PR link(s):**
+
+https://github.com/reltrans/reltransDocs/pull/7
+
+Background
+I am Suryakiran P S from Kerala, India. I am studying for a B.Tech in Electronics and Communication Engineering at Model Engineering College, Kerala, in my first year of undergraduate study. I have been learning Python for about two years and have built projects including a diabetes prediction model using scikit-learn, an autonomous line follower robot, and a micromouse robot. I am experienced with JavaScript, Jupyter notebooks, and Git. I love to explore cool technologies, watch the night sky, and watch movies. I recently started contributing to open source, which led me to GSoC and Reltrans.
+
+Interest in OpenAstronomy
+I discovered Reltrans through OpenAstronomy's GSoC 2026 page and was immediately excited about the "Tutorials and Documentation" project. I believe making scientific tools accessible to all users is just as important as building them. As an ECE student, I understand both the technical infrastructure and the user-facing side of scientific software. I have already started contributing—I identified and fixed issue #7 in reltransDocs (the splash page not appearing in the sidebar) and submitted a Pull Request to demonstrate my commitment to the project.
+
+Project Proposal Application
+Proposal Title: Interactive Tutorials and Automated Testing for the Reltrans Code
+
+Organisation: Reltrans / OpenAstronomy
+
+Summary
+Reltrans is a powerful tool for studying accreting black holes, but its steep learning curve limits accessibility for new users. Two key challenges exist: new users face a difficult onboarding process due to a lack of hands-on documentation, and future development is made riskier by the absence of a comprehensive test suite. This project addresses both by creating interactive Jupyter notebook tutorials and a robust automated testing framework for the Python wrappers, significantly lowering the barrier to entry and making the codebase safer to maintain and extend.
+
+I am confident in my ability to execute this project because of my experience writing Python, managing ML pipelines, and working with Jupyter notebooks. I have already successfully set up the development environment and made my first contribution to the repository.
+
+Deliverables
+A structured series of interactive Jupyter notebook tutorials covering installation, basic Python interface usage, time-averaged spectrum calculation, cross-spectrum calculation, and advanced workflows—hosted in reltransDocs and runnable on SciServer.
+
+A comprehensive automated unit testing framework for the Python wrappers with 85%+ coverage, including edge cases and regression tests, integrated with GitHub Actions CI/CD.
+
+Complete contributor documentation explaining how to extend both the tutorials and test suite for future maintainers, plus a final project report.
+
+Project Timeline & Implementation Plan
+Community Bonding Period (Pre-June 2)
+Goal: Environment Stabilization, Auditing, and Tooling.
+
+Tasks: Set up HEASOFT and compile Reltrans on SciServer and local machines. Conduct a full audit of reltransDocs to identify redundant or missing information. Finalize the "Sample Dataset" selection with mentors.
+
+Learning Milestone: I will use this time to familiarize myself with the Sphinx build system and GitHub Actions syntax to ensure a smooth transition into the coding phase.
+
+Phase 1: Core Tutorial Development
+Week 1 (June 2–8): Onboarding Path
+
+Deliverables: Tutorial 1 (Installation & Environment setup) and Tutorial 2 (Introduction to Python interface and PyXspec integration).
+
+Week 2 (June 9–15): Spectral Core
+
+Deliverables: Tutorial 3 (Running a time-averaged spectrum calculation). Establish the documentation directory structure and initial testing conventions.
+
+Week 3 (June 16–22): Temporal Analysis
+
+Deliverables: Tutorial 4 (Running a cross-spectrum calculation and generating Lag-frequency plots). Implement initial unit tests for core Python wrapper functions.
+
+Week 4 (June 23–29): Advanced Workflows
+
+Deliverables: Tutorial 5 (Advanced workflows and parameter exploration, such as high-spin limits). Implement edge-case tests. First formal mentor review.
+
+Phase 2: Testing, Automation & Science Cases
+Week 5 (June 30 – July 6): Refinement
+
+Tasks: Address mentor feedback from Week 4. Begin a Regression Testing framework to ensure documentation snippets stay functional as the codebase evolves.
+
+Week 6 (July 7–13): Real-World Science Case
+
+Deliverables: Tutorial 6 (Working with real observational data from public missions like NICER or NuSTAR). Complete the regression test suite.
+
+Week 7 (July 14–20): CI/CD Integration
+
+Tasks: Polish Tutorials 1–4. Set up GitHub Actions to automatically build Sphinx documentation and run verification tests on every pull request.
+
+Week 8 (July 21–27): First Evaluation
+
+Milestone: Address first evaluation feedback. Expand test coverage to 85%+ for all tutorial code blocks.
+
+Phase 3: Finalization & Sustainability
+Week 9 (July 28 – Aug 3): Polish & UX
+
+Tasks: Final polish of Tutorials 5–6. Conduct a "User Experience" audit to ensure all rendered Sphinx pages are mobile-friendly and links are valid.
+
+Week 10 (Aug 4–10): The Contributor Guide
+
+Deliverables: Write Contributor Documentation. This will be a "how-to" guide for future GSoC students on how to extend these tutorials and maintain the test suite.
+
+Week 11 (Aug 11–17): Buffer / Overflow
+
+Tasks: Reserved for addressing complex scientific bugs, resolving build issues, or final feedback loops with the SciCommons/INCF team.
+
+Week 12 (Aug 18–24): Final Submission
+
+Milestone: Merge all completed work upstream. Submit the final project report and publish the project summary blog post.
+
+Implementation Strategy
+My approach focuses on Reproducibility and Automation. As an ECE student, I view documentation as a critical "system" that must be verified through testing.
+
+Documentation Engine: I will use Sphinx with the MyST-Parser. This allows for writing in Markdown while utilizing the power of reStructuredText for technical cross-referencing.
+
+Interactive Learning: Tutorials will be developed as Jupyter Notebooks integrated via myst-nb. This ensures users can download the pages and execute the code immediately.
+
+Automated Quality Control: I will implement GitHub Actions. Every change to the documentation will trigger an automated build and verification of code snippets to prevent "documentation rot."
+
+Sustainability: By creating a Contributor Guide, I am ensuring the project remains maintainable. This guide will document the CI/CD pipeline and the testing standards established during the project.
+
+GSoC
+Have you participated previously in GSoC? When? With which project?
+No, this is my first time applying to GSoC.
+
+Are you also applying to other projects?
+No, I am only applying to this project as it perfectly aligns with my interests in ECE and scientific software.
+
+Schedule availability
+My college semester ends in mid-May, giving me almost full availability for the entire GSoC coding period . I have no planned holidays during this period and can commit about 30 hours per week to the project. My clases start in the beginning of July, but other than that so commitments.
+
+Other comments
+
+I used Gemini (Google's AI assistant) and claude as a learning tool to understand documentation workflows and improve my technical writing during the application process. All technical contributions, decisions, and code are entirely my own.
